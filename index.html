@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>skm online｜新光三越</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top utility bar -->
+  <div class="utility-bar">
+    <div class="wrap">
+      <nav class="utility-links" aria-label="集團連結">
+        <a href="#">新光三越官網</a>
+        <span class="sep">|</span>
+        <a href="#">skm online 購物</a>
+        <span class="sep">|</span>
+        <a href="#">skm eats美食地圖</a>
+        <span class="sep">|</span>
+        <a href="#">SKM Media</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="wrap header-inner">
+      <nav class="main-nav" aria-label="主選單">
+        <a href="#" class="nav-item has-caret">商品分類<span class="caret"></span></a>
+        <a href="#" class="nav-item">品牌列表</a>
+        <a href="#" class="nav-item has-caret">旗艦品牌<span class="caret"></span></a>
+        <a href="#" class="nav-item has-caret">SKM主題館<span class="caret"></span></a>
+      </nav>
+
+      <a href="#" class="brand" aria-label="新光三越 skm online">
+        <span class="brand-cn">新光三越<small>SHIN KONG MITSUKOSHI</small></span>
+        <span class="brand-divider"></span>
+        <span class="brand-skm">skm online</span>
+      </a>
+
+      <div class="header-right">
+        <a href="#" class="order-link">訂單查詢</a>
+        <button class="icon-btn" aria-label="搜尋">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="會員">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="購物車，0 件">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+
+      <button class="hamburger" aria-label="開啟選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Promo banner -->
+  <div class="promo-banner" id="promoBanner">
+    <div class="wrap promo-inner">
+      <p>中秋指定禮品滿額贈3,000點！小倉山莊、星廚月餅、甜點名店等多款精選禮盒！立即開逛 ➤</p>
+      <button class="promo-close" id="promoClose" aria-label="關閉公告">×</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Search + hashtags -->
+    <section class="search-section">
+      <div class="wrap">
+        <div class="search-box">
+          <span class="search-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+          </span>
+          <input type="text" class="search-input" aria-label="搜尋商品">
+          <button class="search-btn">搜尋</button>
+        </div>
+        <nav class="hashtags" aria-label="熱門搜尋">
+          <a href="#">#中秋禮品</a>
+          <a href="#">#GIORGIO ARMANI</a>
+          <a href="#">#YSL</a>
+          <a href="#">#PRADA</a>
+          <a href="#">#White Mountaineering</a>
+          <a href="#">#and wander</a>
+          <a href="#">#NAMESAKE</a>
+          <a href="#">#DAIWAPIER 39</a>
+          <a href="#">#SK-II</a>
+          <a href="#">#香水</a>
+          <a href="#">#除濕機</a>
+          <a href="#">#清淨機</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Hero carousel -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-card">
+          <div class="hero-text">
+            <h2>2026 中秋送禮推薦</h2>
+            <p>新光三越中秋禮盒，精選星廚監製月餅、人氣港式流心月餅、日韓人氣伴手禮，企業與長輩送禮首選。</p>
+            <a href="#" class="btn-outline">活動詳情</a>
+          </div>
+          <div class="hero-visual" data-ph="中秋主視覺">
+            <div class="hero-overlay">
+              <div class="hero-cn">中秋<span class="hero-100">100</span></div>
+              <div class="hero-select">SKM<br>SELECT</div>
+              <div class="hero-dates">07.31 — 09.11</div>
+              <div class="hero-promo">指定禮品單筆<br><span class="big">滿<em>3,000</em>贈<em>3,000</em>點</span><small>(不累贈)</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-dots" aria-label="輪播指示">
+          <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Persona circles -->
+    <section class="personas">
+      <div class="wrap">
+        <div class="persona-scroll" id="personaScroll"></div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP -->
+    <section class="section flagship">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-watermark">FLAGSHIP</span>
+          <h2 class="sec-title">旗艦館精選</h2>
+        </div>
+        <div class="brand-scroll" id="brandScroll"></div>
+        <div class="scroll-track"><span class="scroll-thumb"></span></div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="section collections">
+      <div class="wrap">
+        <div class="sec-head with-tabs">
+          <div>
+            <span class="sec-watermark">COLLECTIONS</span>
+            <h2 class="sec-title">潮流精選</h2>
+          </div>
+          <nav class="link-tabs">
+            <a href="#" class="active">今年中秋送禮看這篇！日本百年老鋪獨家聯名、星級月餅、人氣禮盒一次收！</a>
+            <span class="tab-sep">|</span>
+            <a href="#">SKM BEAUTY 8月新品速報！M.A.C限量裸棕秘境<span class="chev">›</span></a>
+          </nav>
+        </div>
+        <div class="collections-grid">
+          <a href="#" class="feature-card">
+            <div class="feature-img" data-ph="專題主圖"></div>
+            <div class="feature-body">
+              <h3>今年中秋送禮看這篇！日本百年老鋪獨家聯名、星級月餅、人氣禮盒一次收！</h3>
+              <span class="feature-date">2026/07/31</span>
+            </div>
+          </a>
+          <div class="collection-products" id="collectionProducts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUST BUY -->
+    <section class="section mustbuy">
+      <div class="wrap">
+        <div class="sec-head with-tabs">
+          <div>
+            <span class="sec-watermark">MUST BUY</span>
+            <h2 class="sec-title">限時搶購</h2>
+          </div>
+          <nav class="pill-tabs">
+            <a href="#" class="active">SKM BEAUTY 新品速報</a>
+            <a href="#">SKM MEN'S 夏日主打精選</a>
+            <a href="#">除濕機推薦</a>
+            <a href="#">Olive Young必買推薦</a>
+          </nav>
+        </div>
+        <div class="product-grid" id="mustbuyGrid"></div>
+      </div>
+    </section>
+
+    <!-- POPULAR -->
+    <section class="section popular">
+      <div class="wrap">
+        <div class="sec-head with-tabs">
+          <div>
+            <span class="sec-watermark">POPULAR</span>
+            <h2 class="sec-title">專屬推薦</h2>
+          </div>
+          <nav class="pill-tabs">
+            <a href="#" class="active">七夕輕奢送禮</a>
+            <a href="#">夏日時尚單品</a>
+            <a href="#">春夏趨勢涼鞋</a>
+          </nav>
+        </div>
+        <div class="product-grid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <!-- BRAND -->
+    <section class="section brandsec">
+      <div class="wrap">
+        <div class="sec-head with-tabs">
+          <div>
+            <span class="sec-watermark">BRAND</span>
+            <h2 class="sec-title">品牌精選</h2>
+          </div>
+          <nav class="pill-tabs">
+            <a href="#" class="active">ESTEE LAUDER</a>
+            <a href="#">Prada Beauty</a>
+            <a href="#">YSL</a>
+            <a href="#">10/10 APOTHECARY</a>
+            <a href="#">AHKAH</a>
+            <a href="#">LANCOME</a>
+            <a href="#">KILIAN PARIS</a>
+            <a href="#">M<span class="chev">›</span></a>
+          </nav>
+        </div>
+        <div class="brand-feature">
+          <div class="brand-banner" data-ph="ESTÉE LAUDER 品牌形象">
+            <div class="brand-banner-text">
+              <div class="bb-logo">ESTĒE LAUDER</div>
+              <div class="bb-sub">雅詩蘭黛全球品牌大使 IU李知恩</div>
+            </div>
+          </div>
+          <div class="brand-products" id="brandProducts"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / non-affiliation disclosure -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">本頁為版面示範原型（prototype），僅供內部展示 BotBonnie WebChat 使用，非新光三越 skm online 官方網站，與新光三越百貨股份有限公司無任何關聯。所有品牌名稱與商標均屬各自所有權人。</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="回到頂端">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.5"><polyline points="6 14 12 8 18 14"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+
+  <!-- BotBonnie WebChat -->
+  <script>
+    // Never place BotBonnie API tokens, API secrets, or CRM keys in static frontend code.
+    const BOTBONNIE_PAGE_ID = "page-b122485515e94d9495b69bc3";
+
+    window.BBAsyncInit = function () {
+      BB.init({
+        appId: BOTBONNIE_PAGE_ID
+      });
+    };
+  </script>
+  <script async type="text/javascript" src="https://asset.botbonnie.com/sdk/sdk.js"></script>
+</body>
+</html>
