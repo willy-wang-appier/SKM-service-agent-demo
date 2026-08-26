@@ -18,31 +18,31 @@ const flagshipBrands = [
 
 // Collections right column (top two fully visible; bottom two cut off in screenshot -> category only)
 const collectionProducts = [
-  {cat:"中秋禮品手冊", name:"小倉山莊 百人一首歌牌 米菓禮盒(大)｜中秋禮品…", price:"1,590", ph:"商品圖"},
-  {cat:"中秋禮品手冊", name:"月映璀璨 島嶼極致甜點選｜中秋禮品手冊", price:"990", ph:"商品圖"},
-  {cat:"中秋禮品手冊", name:"", price:"", ph:"商品圖（截圖裁切）", blocked:true},
-  {cat:"中秋禮品手冊", name:"", price:"", ph:"商品圖（截圖裁切）", blocked:true}
+  {cat:"中秋禮品手冊", name:"小倉山莊 百人一首歌牌 米菓禮盒(大)｜中秋禮品…", price:"1,590", ph:"商品圖", icon:"gift"},
+  {cat:"中秋禮品手冊", name:"月映璀璨 島嶼極致甜點選｜中秋禮品手冊", price:"990", ph:"商品圖", icon:"gift"},
+  {cat:"中秋禮品手冊", name:"", price:"", ph:"商品圖（截圖裁切）", blocked:true, icon:"gift"},
+  {cat:"中秋禮品手冊", name:"", price:"", ph:"商品圖（截圖裁切）", blocked:true, icon:"gift"}
 ];
 
 const mustbuy = [
-  {cat:"KIEHL'S", name:"【KIEHL'S契爾氏】RHC+膠原快充精華", price:"2,400", actions:"view"},
-  {cat:"YSL", name:"【YSL Beauty】時尚4色眼影盤", price:"3,100", actions:"view"},
-  {cat:"MAC", name:"【MAC】裸棕秘境系列-超鎖吻霧感唇釉", price:"1,200", actions:"view"},
-  {cat:"HELENA RUBINSTEIN", name:"【HELENA RUBINSTEIN赫蓮娜】綠寶再生上市雙品組", price:"13,000", was:"19,140", sale:true, actions:"cart"}
+  {cat:"KIEHL'S", name:"【KIEHL'S契爾氏】RHC+膠原快充精華", price:"2,400", actions:"view", icon:"serum", img:"images/product-kiehls.jpg"},
+  {cat:"YSL", name:"【YSL Beauty】時尚4色眼影盤", price:"3,100", actions:"view", icon:"palette", img:"images/product-ysl.webp"},
+  {cat:"MAC", name:"【MAC】裸棕秘境系列-超鎖吻霧感唇釉", price:"1,200", actions:"view", icon:"lipstick", img:"images/product-mac.png"},
+  {cat:"HELENA RUBINSTEIN", name:"【HELENA RUBINSTEIN赫蓮娜】綠寶再生上市雙品組", price:"13,000", was:"19,140", sale:true, actions:"cart", icon:"jar"}
 ];
 
 const popular = [
-  {cat:"RedLine", name:"Illusion 鑽石18K玫瑰金 經典紅線手鏈", price:"23,500", actions:"cart"},
-  {cat:"va vendome aoyama", name:"*【va vendome aoyama】VI 六爪單鑽項鍊(0.03ct)", price:"14,000", actions:"cart"},
-  {cat:"AHKAH", name:"DT【AHKAH】【線上獨家】rola heart 項鍊", price:"13,900", actions:"cart"},
-  {cat:"ME30", name:"Minimalism - Tidal 珍珠手鍊", price:"2,470", was:"2,600", sale:true, actions:"cart"}
+  {cat:"RedLine", name:"Illusion 鑽石18K玫瑰金 經典紅線手鏈", price:"23,500", actions:"cart", icon:"jewelry", img:"images/product-redline.jpg"},
+  {cat:"va vendome aoyama", name:"*【va vendome aoyama】VI 六爪單鑽項鍊(0.03ct)", price:"14,000", actions:"cart", icon:"jewelry", img:"images/product-vavendome.webp"},
+  {cat:"AHKAH", name:"DT【AHKAH】【線上獨家】rola heart 項鍊", price:"13,900", actions:"cart", icon:"jewelry", img:"images/product-ahkah.webp"},
+  {cat:"ME30", name:"Minimalism - Tidal 珍珠手鍊", price:"2,470", was:"2,600", sale:true, actions:"cart", icon:"jewelry", img:"images/product-me30.jpg"}
 ];
 
 const brandProducts = [
-  {cat:"ESTEE LAUDER", name:"【IU同款新色#06冰紛莓果】ESTEE LAUDER 雅…", price:"990"},
-  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】白金黑松露逆時霜組", price:"8,450", was:"10,319"},
-  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】年輕無敵一夜修護膠原霜75ML", price:"5,600"},
-  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】粉持久完美鎖妝氣墊粉餅", price:"2,400"}
+  {cat:"ESTEE LAUDER", name:"【IU同款新色#06冰紛莓果】ESTEE LAUDER 雅…", price:"990", icon:"lipstick"},
+  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】白金黑松露逆時霜組", price:"8,450", was:"10,319", icon:"jar", img:"images/product-estee-jar.png"},
+  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】年輕無敵一夜修護膠原霜75ML", price:"5,600", icon:"jar", img:"images/product-estee-jar.png"},
+  {cat:"ESTEE LAUDER", name:"【ESTEE LAUDER】粉持久完美鎖妝氣墊粉餅", price:"2,400", icon:"palette"}
 ];
 
 /* ================= Helpers ================= */
@@ -69,7 +69,7 @@ function productCard(p){
   return `
   <article class="pcard">
     ${p.sale ? `<span class="sale-badge">Sale</span>`:""}
-    <div class="thumb" data-ph="${p.ph||"商品圖"}"></div>
+    <div class="thumb" data-icon="${p.icon||"serum"}">${p.img ? `<img class="thumb-img" src="${p.img}" alt="${p.name||p.cat||""}">` : ""}</div>
     <div class="body">
       <div class="cat">${p.cat||""}</div>
       <div class="name">${p.name||""}</div>
@@ -83,8 +83,8 @@ function productCard(p){
 function render(){
   // Personas
   const ps = document.getElementById("personaScroll");
-  personas.forEach(name=>{
-    ps.appendChild(el(`<div class="persona"><div class="persona-circle"></div><span>${name}</span></div>`));
+  personas.forEach((name, i)=>{
+    ps.appendChild(el(`<div class="persona"><div class="persona-circle" data-avatar="${(i%8)+1}"></div><span>${name}</span></div>`));
   });
 
   // Flagship brands

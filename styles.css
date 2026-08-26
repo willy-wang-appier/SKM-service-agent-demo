@@ -87,8 +87,7 @@ img{max-width:100%;display:block;}
 .btn-outline{align-self:flex-start;border:1px solid #333;padding:13px 44px;font-size:15px;letter-spacing:2px;}
 .btn-outline:hover{background:#333;color:#fff;}
 
-.hero-visual{position:relative;background:linear-gradient(135deg,#e7e2d7 0%,#d9d3c6 60%,#cfc8b9 100%);overflow:hidden;}
-.hero-visual::after{content:attr(data-ph);position:absolute;right:16px;bottom:12px;font-size:11px;color:rgba(0,0,0,.28);letter-spacing:1px;}
+.hero-visual{position:relative;background:url("images/hero-banner.jpg") no-repeat center/cover;overflow:hidden;}
 .hero-overlay{position:absolute;left:9%;top:50%;transform:translateY(-50%);color:#2f2f33;}
 .hero-cn{font-family:"Noto Serif TC",serif;font-size:74px;font-weight:700;line-height:.9;position:relative;}
 .hero-100{font-family:"Playfair Display",serif;font-style:italic;font-size:120px;color:#cfc8b9;position:absolute;left:120px;top:-24px;font-weight:600;}
@@ -107,8 +106,16 @@ img{max-width:100%;display:block;}
 .personas{padding:44px 0 10px;overflow:hidden;}
 .persona-scroll{display:flex;gap:44px;overflow-x:auto;padding-bottom:20px;scrollbar-width:thin;}
 .persona{flex:0 0 auto;text-align:center;width:130px;}
-.persona-circle{width:130px;height:130px;border-radius:50%;background:linear-gradient(150deg,#cdbfae,#a9998a);position:relative;}
+.persona-circle{width:130px;height:130px;border-radius:50%;background:linear-gradient(150deg,#cdbfae,#a9998a);position:relative;overflow:hidden;}
 .persona-circle::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,255,255,.06);}
+.persona-circle[data-avatar="1"]{background-image:url("images/persona-1.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="2"]{background-image:url("images/persona-2.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="3"]{background-image:url("images/persona-3.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="4"]{background-image:url("images/persona-4.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="5"]{background-image:url("images/persona-5.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="6"]{background-image:url("images/persona-6.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="7"]{background-image:url("images/persona-7.png");background-size:cover;background-position:center;}
+.persona-circle[data-avatar="8"]{background-image:url("images/persona-8.png");background-size:cover;background-position:center;}
 .persona span{display:block;margin-top:14px;font-size:15px;color:#333;font-weight:500;}
 
 /* ---------- Section shell ---------- */
@@ -132,7 +139,8 @@ img{max-width:100%;display:block;}
 /* ---------- Flagship ---------- */
 .brand-scroll{display:grid;grid-auto-flow:column;grid-template-rows:1fr 1fr;grid-auto-columns:11.6%;gap:14px;overflow-x:auto;padding-bottom:14px;scrollbar-width:none;}
 .brand-scroll::-webkit-scrollbar{display:none;}
-.brand-logo{background:#fdfcfa;border:1px solid #ececec;aspect-ratio:1/.66;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;}
+.brand-logo{background:#fdfcfa;border:1px solid #ececec;aspect-ratio:1/.66;display:flex;align-items:center;justify-content:center;padding:14px 14px 20px;text-align:center;position:relative;}
+.brand-logo::after{content:"";position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:22px;height:2px;background:linear-gradient(90deg,#c8102e,#a9843c);border-radius:2px;opacity:.55;}
 .brand-logo span{font-family:"Noto Serif TC",serif;font-size:15px;letter-spacing:.5px;color:#2a2a2a;line-height:1.25;}
 .scroll-track{height:4px;background:#e0dacf;border-radius:3px;margin-top:16px;position:relative;}
 .scroll-thumb{position:absolute;left:0;top:0;height:100%;width:62%;background:#8f8878;border-radius:3px;}
@@ -140,8 +148,7 @@ img{max-width:100%;display:block;}
 /* ---------- Collections ---------- */
 .collections-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
 .feature-card{background:#fff;display:flex;flex-direction:column;}
-.feature-img{aspect-ratio:16/10;background:linear-gradient(135deg,#e3ddd0,#d3ccbc);position:relative;}
-.feature-img::after{content:attr(data-ph);position:absolute;right:14px;bottom:10px;font-size:11px;color:rgba(0,0,0,.28);}
+.feature-img{aspect-ratio:16/10;background:url("images/collections-feature-cropped.png") no-repeat center/cover;position:relative;}
 .feature-body{padding:26px 30px 34px;}
 .feature-body h3{font-size:20px;font-weight:700;line-height:1.55;margin-bottom:20px;}
 .feature-date{font-size:13px;color:#8a8a8a;letter-spacing:1px;}
@@ -152,7 +159,14 @@ img{max-width:100%;display:block;}
 .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
 .pcard{background:#fff;position:relative;display:flex;flex-direction:column;}
 .pcard .thumb{aspect-ratio:1/1;background:linear-gradient(140deg,#f4f1eb,#e6e0d4);position:relative;}
-.pcard .thumb::after{content:attr(data-ph);position:absolute;right:12px;bottom:10px;font-size:10px;color:rgba(0,0,0,.25);}
+.pcard .thumb-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#ffffff;padding:10%;box-sizing:border-box;}
+.pcard .thumb[data-icon="serum"]{background:radial-gradient(circle at 50% 42%,#eef2e9 0%,#dfe6d6 70%),url("images/icon-serum.svg") center/42% no-repeat;}
+.pcard .thumb[data-icon="jar"]{background:radial-gradient(circle at 50% 42%,#f2ece0 0%,#e3d8c4 70%),url("images/icon-jar.svg") center/42% no-repeat;}
+.pcard .thumb[data-icon="lipstick"]{background:radial-gradient(circle at 50% 42%,#f7e9e6 0%,#eccdc6 70%),url("images/icon-lipstick.svg") center/42% no-repeat;}
+.pcard .thumb[data-icon="palette"]{background:radial-gradient(circle at 50% 42%,#f0eaf0 0%,#ddd2df 70%),url("images/icon-palette.svg") center/46% no-repeat;}
+.pcard .thumb[data-icon="perfume"]{background:radial-gradient(circle at 50% 42%,#f3ede2 0%,#e6d9c3 70%),url("images/icon-perfume.svg") center/42% no-repeat;}
+.pcard .thumb[data-icon="gift"]{background:radial-gradient(circle at 50% 42%,#faeceb 0%,#f0d3d1 70%),url("images/icon-gift.svg") center/46% no-repeat;}
+.pcard .thumb[data-icon="jewelry"]{background:radial-gradient(circle at 50% 42%,#f8f3e7 0%,#eee0c4 70%),url("images/icon-jewelry.svg") center/46% no-repeat;}
 .sale-badge{position:absolute;top:0;right:0;background:var(--skm-red);color:#fff;font-size:12px;padding:5px 12px;z-index:2;}
 .pcard .body{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column;}
 .pcard .cat{font-size:12px;color:#999;letter-spacing:.5px;margin-bottom:8px;}
@@ -170,8 +184,7 @@ img{max-width:100%;display:block;}
 
 /* ---------- Brand feature ---------- */
 .brand-feature{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;}
-.brand-banner{aspect-ratio:1/1;background:linear-gradient(160deg,#1c2a44,#0f1a30);position:relative;display:flex;align-items:center;justify-content:center;}
-.brand-banner::after{content:attr(data-ph);position:absolute;right:14px;bottom:10px;font-size:11px;color:rgba(255,255,255,.3);}
+.brand-banner{aspect-ratio:1/1;background:url("images/brand-illustration.svg") no-repeat center 82%/70%,linear-gradient(160deg,#1c2a44,#0f1a30);position:relative;display:flex;align-items:center;justify-content:center;}
 .brand-banner-text{text-align:center;color:#fff;}
 .bb-logo{font-family:"Noto Serif TC",serif;font-size:34px;letter-spacing:3px;}
 .bb-sub{font-size:14px;letter-spacing:2px;margin-top:14px;opacity:.9;}
@@ -254,3 +267,6 @@ img{max-width:100%;display:block;}
   .pcard .name{font-size:13px;min-height:42px;}
   .brand-scroll{grid-auto-columns:42%;}
 }
+
+/* Local-only: real hero banner already contains its own text layout, hide the illustrative overlay to avoid duplication */
+.hero-visual .hero-overlay{display:none;}
